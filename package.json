@@ -1,0 +1,13 @@
+{
+    "name": "eslint-poc",
+    "version": "1.0.0",
+    "description": "Node.js development template",
+    "main": "index.js",
+    "scripts": {
+        "lint": "eslint .",
+        "start": "node index.js"
+    },
+    "devDependencies": {
+        "eslint": "^8.57.0"
+    }
+}

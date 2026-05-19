@@ -1,0 +1,9 @@
+{
+    "eslint.runtime": "/workspaces/eslint-poc/.vscode/node_proxy.sh",
+    "eslint.enable": true,
+    "eslint.run": "onType",
+    "editor.formatOnSave": true,
+    "[javascript]": {
+        "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+    }
+}
